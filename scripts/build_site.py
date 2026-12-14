@@ -47,7 +47,7 @@ INDEX_TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OpenNIC Search</title>
-<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<link href="pagefind/pagefind-ui.css" rel="stylesheet">
 <style>
   :root { color-scheme: light dark; }
   body { font-family: system-ui, sans-serif; max-width: 700px; margin: 3rem auto; padding: 0 1rem; }
