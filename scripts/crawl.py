@@ -164,9 +164,7 @@ def main():
     crawl_state = load_json(CRAWL_STATE_FILE, {})
 
     if not domains:
-        print("data/domains.json is empty -- run fetch_zones.py first.")
-        return
-
+        raise SystemExit("data/domains.json is empty -- run fetch_zones.py first.")
     opennic_server_ip = find_opennic_server()
     batch = pick_batch(list(domains.keys()), crawl_state, BATCH_SIZE)
     print(f"Crawling {len(batch)} of {len(domains)} known domains this run...")
