@@ -59,7 +59,7 @@ INDEX_TEMPLATE = """<!doctype html>
 <h1>OpenNIC Search</h1>
 <p>A search engine for domains on the OpenNIC alternative DNS network ({count} pages indexed).</p>
 <div id="search"></div>
-<script src="/pagefind/pagefind-ui.js"></script>
+<script src="pagefind/pagefind-ui.js"></script>
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   new PagefindUI({ element: "#search", showSubResults: true });
