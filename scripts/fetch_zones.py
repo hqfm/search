@@ -63,16 +63,21 @@ def discover_tlds(server_ip):
 
 def discover_master(server_ip, tld):
     """
-    Each TLD zone publishes a TXT record on itself listing its master
-    nameserver(s) (this is how OpenNIC's own tooling finds masters too).
-    We then resolve that nameserver's own hostname to an IP address.
+    Discover a TLD master using OpenNIC DNS information.
     """
     raw = query_txt(server_ip, f"{tld}.")
-    master_hostnames = [line.strip().strip(".") for line in raw if line.strip().lower().startswith("ns")]
+
+    master_hostnames = [
+        line.strip().strip(".")
+        for line in raw
+        if line.strip().lower().startswith("ns")
+    ]
+
     for hostname in master_hostnames:
         ip = query_a(server_ip, hostname)
         if ip:
             return ip
+
     return None
 
 
@@ -159,6 +164,7 @@ def main():
     print(f"Found {len(tlds)} TLDs: {', '.join(tlds)}")
 
     all_current = {}
+    successful_tlds = set()
     for tld in tlds:
         master_ip = discover_master(server_ip, tld)
         if not master_ip:
@@ -171,9 +177,12 @@ def main():
             continue
 
         domains = extract_domains_from_zone(zone, tld)
+        successful_tlds.add(tld)
         print(f"  [{tld}] {len(domains)} domains (master {master_ip})")
         all_current.update(domains)
 
+    if not successful_tlds:
+        raise RuntimeError("No TLD zone transfers succeeded. Existing database preserved.")
     added = sorted(set(all_current) - set(existing))
     removed = sorted(set(existing) - set(all_current))
 
