@@ -163,26 +163,35 @@ def main():
     tlds = discover_tlds(server_ip)
     print(f"Found {len(tlds)} TLDs: {', '.join(tlds)}")
 
+    
     all_current = {}
     successful_tlds = set()
+
     for tld in tlds:
-        master_ip = discover_master(server_ip, tld)
-        if not master_ip:
-            print(f"  [{tld}] could not find a master server, skipping")
-            continue
         try:
-            zone = do_axfr(master_ip, f"{tld}.")
+            zone = do_axfr(server_ip, f"{tld}.")
         except Exception as exc:
             print(f"  [{tld}] zone transfer failed ({exc}), skipping")
             continue
 
         domains = extract_domains_from_zone(zone, tld)
         successful_tlds.add(tld)
-        print(f"  [{tld}] {len(domains)} domains (master {master_ip})")
+        print(f"  [{tld}] {len(domains)} domains (server {server_ip})")
         all_current.update(domains)
 
     if not successful_tlds:
-        raise RuntimeError("No TLD zone transfers succeeded. Existing database preserved.")
+        raise RuntimeError(
+            "No TLD zones transferred successfully. "
+            "Refusing to overwrite the existing domain database."
+        )
+
+    # Preserve existing data for TLDs whose transfers failed.
+    failed_tlds = set(tlds) - successful_tlds
+
+    for domain, info in existing.items():
+        if info.get("tld") in failed_tlds:
+            all_current.setdefault(domain, info)
+
     added = sorted(set(all_current) - set(existing))
     removed = sorted(set(existing) - set(all_current))
 
@@ -194,7 +203,7 @@ def main():
             "nameservers": info["nameservers"],
             "nameserver_ips": info.get("nameserver_ips", {}),
             "first_seen": prior.get("first_seen", timestamp),
-            "last_seen": timestamp,
+            "last_seen": (     timestamp     if info["tld"] in successful_tlds     else prior.get("last_seen", timestamp) ),
         }
 
     with open(DOMAINS_FILE, "w", encoding="utf-8") as f:
