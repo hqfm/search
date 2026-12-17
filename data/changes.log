@@ -1255,3 +1255,7 @@
 2026-12-16T20:45:38Z no changes (1240 domains total)
 2026-12-17T04:33:29Z no changes (1240 domains total)
 2026-12-17T12:19:20Z no changes (1240 domains total)
+2026-12-17T21:45:33Z +1 -2
+  + acme.libre
+  - anikwacas.indy
+  - naminas.indy
