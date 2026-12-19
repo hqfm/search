@@ -4,5 +4,5 @@
   "url": "http://p2p.oss/",
   "title": "LNMP - LEMP stack/LAMP stack/LNMP stack installation scripts for CentOS/Redhat Debian and Ubuntu",
   "text": "LNMP - LEMP stack/LAMP stack/LNMP stack installation scripts for CentOS/Redhat Debian and Ubuntu {{ currentLanguage === 'en' ? '\u00e4\u00b8\u00ad\u00e6\u0096\u0087' : 'English' }} LNMP {{ translations[currentLanguage].subtitle }} {{ translations[currentLanguage].demoWarning }} {{ feature.icon }} {{ feature.title }} {{ feature.description }} {{ translations[currentLanguage].getStarted }} phpMyAdmin PHP Info PHP Prober Opcache APC eAccelerator",
-  "crawled_at": "2026-12-16T10:58:19Z"
+  "crawled_at": "2026-12-19T20:55:15Z"
 }
