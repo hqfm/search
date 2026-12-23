@@ -2072,403 +2072,403 @@
     "status": "ok"
   },
   "ithelp.pirate": {
-    "last_attempt": "2026-12-19T03:47:48Z",
+    "last_attempt": "2026-12-23T04:40:55Z",
     "status": "ok"
   },
   "itmag.geek": {
-    "last_attempt": "2026-12-19T03:47:49Z",
+    "last_attempt": "2026-12-23T04:40:56Z",
     "status": "ok"
   },
   "itmag.libre": {
-    "last_attempt": "2026-12-19T03:47:50Z",
+    "last_attempt": "2026-12-23T04:40:56Z",
     "status": "ok"
   },
   "itmag.pirate": {
-    "last_attempt": "2026-12-19T03:47:50Z",
+    "last_attempt": "2026-12-23T04:40:57Z",
     "status": "ok"
   },
   "itshaman.geek": {
-    "last_attempt": "2026-12-19T03:47:51Z",
+    "last_attempt": "2026-12-23T04:40:58Z",
     "status": "ok"
   },
   "itshaman.libre": {
-    "last_attempt": "2026-12-19T03:47:52Z",
+    "last_attempt": "2026-12-23T04:40:59Z",
     "status": "ok"
   },
   "itshaman.pirate": {
-    "last_attempt": "2026-12-19T03:47:52Z",
+    "last_attempt": "2026-12-23T04:40:59Z",
     "status": "ok"
   },
   "itzone.pirate": {
-    "last_attempt": "2026-12-19T03:47:53Z",
+    "last_attempt": "2026-12-23T04:41:00Z",
     "status": "ok"
   },
   "ivanch.cyb": {
-    "last_attempt": "2026-12-19T03:47:54Z",
+    "last_attempt": "2026-12-23T04:41:01Z",
     "status": "unreachable"
   },
   "ivoid.null": {
-    "last_attempt": "2026-12-19T03:47:54Z",
+    "last_attempt": "2026-12-23T04:41:01Z",
     "status": "dns_failed"
   },
   "izv.oz": {
-    "last_attempt": "2026-12-19T03:47:54Z",
+    "last_attempt": "2026-12-23T04:41:01Z",
     "status": "dns_failed"
   },
   "jacintapaper.oz": {
-    "last_attempt": "2026-12-19T03:47:54Z",
+    "last_attempt": "2026-12-23T04:41:01Z",
     "status": "dns_failed"
   },
   "jack.oz": {
-    "last_attempt": "2026-12-19T03:47:54Z",
+    "last_attempt": "2026-12-23T04:41:01Z",
     "status": "dns_failed"
   },
   "jackie.chan": {
-    "last_attempt": "2026-12-19T03:47:54Z",
+    "last_attempt": "2026-12-23T04:41:01Z",
     "status": "unreachable"
   },
   "jakkals.epic": {
-    "last_attempt": "2026-12-19T03:48:10Z",
+    "last_attempt": "2026-12-23T04:41:17Z",
     "status": "unreachable"
   },
   "jam.null": {
-    "last_attempt": "2026-12-19T03:48:11Z",
+    "last_attempt": "2026-12-23T04:41:17Z",
     "status": "dns_failed"
   },
   "jay.null": {
-    "last_attempt": "2026-12-19T03:48:11Z",
+    "last_attempt": "2026-12-23T04:41:17Z",
     "status": "dns_failed"
   },
   "jeffutf8.cyb": {
-    "last_attempt": "2026-12-19T03:48:11Z",
+    "last_attempt": "2026-12-23T04:41:17Z",
     "status": "unreachable"
   },
   "jetsam.oss": {
-    "last_attempt": "2026-12-19T03:48:11Z",
+    "last_attempt": "2026-12-23T04:41:17Z",
     "status": "dns_failed"
   },
   "jimmy.geek": {
-    "last_attempt": "2026-12-19T03:48:11Z",
+    "last_attempt": "2026-12-23T04:41:17Z",
     "status": "dns_failed"
   },
   "jkkt.pirate": {
-    "last_attempt": "2026-12-19T03:48:11Z",
+    "last_attempt": "2026-12-23T04:41:17Z",
     "status": "unreachable"
   },
   "jlpn.null": {
-    "last_attempt": "2026-12-19T03:48:19Z",
+    "last_attempt": "2026-12-23T04:41:26Z",
     "status": "dns_failed"
   },
   "joan.null": {
-    "last_attempt": "2026-12-19T03:48:19Z",
+    "last_attempt": "2026-12-23T04:41:26Z",
     "status": "dns_failed"
   },
   "joel.libre": {
-    "last_attempt": "2026-12-19T03:48:20Z",
+    "last_attempt": "2026-12-23T04:41:26Z",
     "status": "ok"
   },
   "jon.oss": {
-    "last_attempt": "2026-12-19T03:48:21Z",
+    "last_attempt": "2026-12-23T04:41:27Z",
     "status": "ok"
   },
   "jon.oz": {
-    "last_attempt": "2026-12-19T03:48:21Z",
+    "last_attempt": "2026-12-23T04:41:28Z",
     "status": "dns_failed"
   },
   "jonah.cyb": {
-    "last_attempt": "2026-12-19T03:48:21Z",
+    "last_attempt": "2026-12-23T04:41:28Z",
     "status": "unreachable"
   },
   "jonaharagon.cyb": {
-    "last_attempt": "2026-12-19T03:48:37Z",
+    "last_attempt": "2026-12-23T04:41:44Z",
     "status": "unreachable"
   },
   "jonasmoeller.bbs": {
-    "last_attempt": "2026-12-19T03:48:53Z",
+    "last_attempt": "2026-12-23T04:42:00Z",
     "status": "dns_failed"
   },
   "jonasmoeller.oz": {
-    "last_attempt": "2026-12-19T03:48:54Z",
+    "last_attempt": "2026-12-23T04:42:00Z",
     "status": "dns_failed"
   },
   "jordan.geek": {
-    "last_attempt": "2026-12-19T03:48:54Z",
+    "last_attempt": "2026-12-23T04:42:00Z",
     "status": "unreachable"
   },
   "jordan.oz": {
-    "last_attempt": "2026-12-19T03:49:10Z",
+    "last_attempt": "2026-12-23T04:42:16Z",
     "status": "dns_failed"
   },
   "joshmcguire.oz": {
-    "last_attempt": "2026-12-19T03:49:10Z",
+    "last_attempt": "2026-12-23T04:42:16Z",
     "status": "dns_failed"
   },
   "joshott.o": {
-    "last_attempt": "2026-12-19T03:49:10Z",
+    "last_attempt": "2026-12-23T04:42:16Z",
     "status": "dns_failed"
   },
   "jriese.null": {
-    "last_attempt": "2026-12-19T03:49:10Z",
+    "last_attempt": "2026-12-23T04:42:17Z",
     "status": "dns_failed"
   },
   "justadelphox.null": {
-    "last_attempt": "2026-12-19T03:49:10Z",
+    "last_attempt": "2026-12-23T04:42:17Z",
     "status": "dns_failed"
   },
   "kalena.oz": {
-    "last_attempt": "2026-12-19T03:49:10Z",
+    "last_attempt": "2026-12-23T04:42:17Z",
     "status": "dns_failed"
   },
   "karasu.chan": {
-    "last_attempt": "2026-12-19T03:49:10Z",
+    "last_attempt": "2026-12-23T04:42:17Z",
     "status": "unreachable"
   },
   "kasthack.null": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "kat.libre": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "katie.null": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "kbg.null": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "keith.null": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "kel.null": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "kenneth.cyb": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "kije.null": {
-    "last_attempt": "2026-12-19T03:49:27Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "dns_failed"
   },
   "kindaquirky.epic": {
-    "last_attempt": "2026-12-19T11:27:13Z",
+    "last_attempt": "2026-12-23T04:42:33Z",
     "status": "ok"
   },
   "kingstonwikkerink.dyn": {
-    "last_attempt": "2026-12-19T11:27:14Z",
+    "last_attempt": "2026-12-23T04:42:34Z",
     "status": "unreachable"
   },
   "kink.oz": {
-    "last_attempt": "2026-12-19T11:27:30Z",
+    "last_attempt": "2026-12-23T04:42:50Z",
     "status": "dns_failed"
   },
   "kinkfans.oz": {
-    "last_attempt": "2026-12-19T11:27:30Z",
+    "last_attempt": "2026-12-23T04:42:50Z",
     "status": "dns_failed"
   },
   "kiren.null": {
-    "last_attempt": "2026-12-19T11:27:30Z",
+    "last_attempt": "2026-12-23T04:42:50Z",
     "status": "dns_failed"
   },
   "kiwix.oss": {
-    "last_attempt": "2026-12-19T11:27:30Z",
+    "last_attempt": "2026-12-23T04:42:50Z",
     "status": "dns_failed"
   },
   "kjo.null": {
-    "last_attempt": "2026-12-19T11:27:30Z",
+    "last_attempt": "2026-12-23T04:42:50Z",
     "status": "dns_failed"
   },
   "klim.null": {
-    "last_attempt": "2026-12-19T11:27:31Z",
+    "last_attempt": "2026-12-23T04:42:50Z",
     "status": "dns_failed"
   },
   "klim.oz": {
-    "last_attempt": "2026-12-19T11:27:31Z",
+    "last_attempt": "2026-12-23T04:42:50Z",
     "status": "dns_failed"
   },
   "kliv.cyb": {
-    "last_attempt": "2026-12-19T11:27:31Z",
+    "last_attempt": "2026-12-23T04:42:51Z",
     "status": "unreachable"
   },
   "kmrov.null": {
-    "last_attempt": "2026-12-19T11:27:47Z",
+    "last_attempt": "2026-12-23T04:43:07Z",
     "status": "dns_failed"
   },
   "koakuma.chan": {
-    "last_attempt": "2026-12-19T11:27:47Z",
+    "last_attempt": "2026-12-23T04:43:07Z",
     "status": "unreachable"
   },
   "kohl.chan": {
-    "last_attempt": "2026-12-19T11:28:03Z",
+    "last_attempt": "2026-12-23T04:43:23Z",
     "status": "unreachable"
   },
   "korvali.bbs": {
-    "last_attempt": "2026-12-19T11:28:03Z",
+    "last_attempt": "2026-12-23T04:43:23Z",
     "status": "dns_failed"
   },
   "korvali.o": {
-    "last_attempt": "2026-12-19T11:28:03Z",
+    "last_attempt": "2026-12-23T04:43:23Z",
     "status": "dns_failed"
   },
   "korzq.epic": {
-    "last_attempt": "2026-12-19T11:28:04Z",
+    "last_attempt": "2026-12-23T04:43:23Z",
     "status": "ok"
   },
   "kotori.chan": {
-    "last_attempt": "2026-12-19T11:28:05Z",
+    "last_attempt": "2026-12-23T04:43:24Z",
     "status": "unreachable"
   },
   "kpgltu.oz": {
-    "last_attempt": "2026-12-19T11:28:21Z",
+    "last_attempt": "2026-12-23T04:43:40Z",
     "status": "dns_failed"
   },
   "kunago.cyb": {
-    "last_attempt": "2026-12-19T11:28:21Z",
+    "last_attempt": "2026-12-23T04:43:40Z",
     "status": "unreachable"
   },
   "kylelefton.dyn": {
-    "last_attempt": "2026-12-19T11:28:29Z",
+    "last_attempt": "2026-12-23T04:43:49Z",
     "status": "unreachable"
   },
   "l2dwarfmode.oz": {
-    "last_attempt": "2026-12-19T11:28:45Z",
+    "last_attempt": "2026-12-23T04:44:05Z",
     "status": "dns_failed"
   },
   "labas.oz": {
-    "last_attempt": "2026-12-19T11:28:45Z",
+    "last_attempt": "2026-12-23T04:44:05Z",
     "status": "dns_failed"
   },
   "lainfaith.cyb": {
-    "last_attempt": "2026-12-19T11:28:45Z",
+    "last_attempt": "2026-12-23T04:44:05Z",
     "status": "ok"
   },
   "lan.null": {
-    "last_attempt": "2026-12-19T11:28:46Z",
+    "last_attempt": "2026-12-23T04:44:06Z",
     "status": "dns_failed"
   },
   "land.oz": {
-    "last_attempt": "2026-12-19T11:28:46Z",
+    "last_attempt": "2026-12-23T04:44:06Z",
     "status": "dns_failed"
   },
   "lanodan.cyb": {
-    "last_attempt": "2026-12-19T11:28:46Z",
+    "last_attempt": "2026-12-23T04:44:06Z",
     "status": "dns_failed"
   },
   "larrycashdollar.geek": {
-    "last_attempt": "2026-12-19T11:28:46Z",
+    "last_attempt": "2026-12-23T04:44:06Z",
     "status": "unreachable"
   },
   "laubacher.cyb": {
-    "last_attempt": "2026-12-19T11:29:02Z",
+    "last_attempt": "2026-12-23T04:44:22Z",
     "status": "unreachable"
   },
   "lcars.null": {
-    "last_attempt": "2026-12-19T11:29:18Z",
+    "last_attempt": "2026-12-23T04:44:38Z",
     "status": "dns_failed"
   },
   "lcpdb.cyb": {
-    "last_attempt": "2026-12-19T11:29:18Z",
+    "last_attempt": "2026-12-23T04:44:38Z",
     "status": "unreachable"
   },
   "learning-ruby.cyb": {
-    "last_attempt": "2026-12-19T11:29:34Z",
+    "last_attempt": "2026-12-23T04:44:54Z",
     "status": "dns_failed"
   },
   "letrance.null": {
-    "last_attempt": "2026-12-19T11:29:34Z",
+    "last_attempt": "2026-12-23T04:44:54Z",
     "status": "dns_failed"
   },
   "lets.cyb": {
-    "last_attempt": "2026-12-19T11:29:35Z",
+    "last_attempt": "2026-12-23T04:44:54Z",
     "status": "unreachable"
   },
   "letus.cyb": {
-    "last_attempt": "2026-12-19T11:29:51Z",
+    "last_attempt": "2026-12-23T04:45:10Z",
     "status": "unreachable"
   },
   "lexo.null": {
-    "last_attempt": "2026-12-19T11:30:07Z",
+    "last_attempt": "2026-12-23T04:45:26Z",
     "status": "dns_failed"
   },
   "liam.oz": {
-    "last_attempt": "2026-12-19T11:30:07Z",
+    "last_attempt": "2026-12-23T04:45:26Z",
     "status": "dns_failed"
   },
   "lib.dyn": {
-    "last_attempt": "2026-12-19T11:30:07Z",
+    "last_attempt": "2026-12-23T04:45:26Z",
     "status": "unreachable"
   },
   "lib.oss": {
-    "last_attempt": "2026-12-19T11:30:08Z",
+    "last_attempt": "2026-12-23T04:45:27Z",
     "status": "ok"
   },
   "libertybsd.neo": {
-    "last_attempt": "2026-12-19T11:30:08Z",
+    "last_attempt": "2026-12-23T04:45:28Z",
     "status": "unreachable"
   },
   "libertybsd.oz": {
-    "last_attempt": "2026-12-19T11:30:17Z",
+    "last_attempt": "2026-12-23T04:45:36Z",
     "status": "dns_failed"
   },
   "liilliil.geek": {
-    "last_attempt": "2026-12-19T11:30:17Z",
+    "last_attempt": "2026-12-23T04:45:36Z",
     "status": "dns_failed"
   },
   "lila.oss": {
-    "last_attempt": "2026-12-19T11:30:17Z",
+    "last_attempt": "2026-12-23T04:45:36Z",
     "status": "ok"
   },
   "lily.null": {
-    "last_attempt": "2026-12-19T11:30:18Z",
+    "last_attempt": "2026-12-23T04:45:37Z",
     "status": "dns_failed"
   },
   "limpatzk.geek": {
-    "last_attempt": "2026-12-19T11:30:18Z",
+    "last_attempt": "2026-12-23T04:45:37Z",
     "status": "dns_failed"
   },
   "linkinbi.o": {
-    "last_attempt": "2026-12-19T11:30:18Z",
+    "last_attempt": "2026-12-23T04:45:37Z",
     "status": "dns_failed"
   },
   "linux.bbs": {
-    "last_attempt": "2026-12-19T11:30:18Z",
+    "last_attempt": "2026-12-23T04:45:37Z",
     "status": "unreachable"
   },
   "linux.epic": {
-    "last_attempt": "2026-12-19T11:30:34Z",
+    "last_attempt": "2026-12-23T04:45:53Z",
     "status": "dns_failed"
   },
   "linux.geek": {
-    "last_attempt": "2026-12-19T11:30:34Z",
+    "last_attempt": "2026-12-23T04:45:53Z",
     "status": "ok"
   },
   "linux.null": {
-    "last_attempt": "2026-12-19T11:30:35Z",
+    "last_attempt": "2026-12-23T04:45:54Z",
     "status": "dns_failed"
   },
   "linux.pirate": {
-    "last_attempt": "2026-12-19T11:30:35Z",
+    "last_attempt": "2026-12-23T04:45:54Z",
     "status": "ok"
   },
   "linuxadmin.pirate": {
-    "last_attempt": "2026-12-19T11:30:35Z",
+    "last_attempt": "2026-12-23T04:45:54Z",
     "status": "ok"
   },
   "linuxzone.libre": {
-    "last_attempt": "2026-12-19T11:30:36Z",
+    "last_attempt": "2026-12-23T04:45:55Z",
     "status": "ok"
   },
   "linuxzone.pirate": {
-    "last_attempt": "2026-12-19T11:30:37Z",
+    "last_attempt": "2026-12-23T04:45:56Z",
     "status": "ok"
   },
   "lisa.indy": {
-    "last_attempt": "2026-12-19T11:30:37Z",
+    "last_attempt": "2026-12-23T04:45:57Z",
     "status": "ok"
   },
   "list.cyb": {
